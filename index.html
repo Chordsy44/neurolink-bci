@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroLink BCI — Think It. See It.</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+</head>
+<body>
+    <!-- Particle Canvas Background -->
+    <canvas id="neuralCanvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <span class="logo-icon">⟁</span>
+                <span class="logo-text">Neuro<span class="accent">Link</span></span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#technology">Technology</a></li>
+                <li><a href="#how-it-works">How It Works</a></li>
+                <li><a href="#research">Research</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Currently in Active Research & Development
+            </div>
+            <h1 class="hero-title">
+                <span class="line">Think It.</span>
+                <span class="line accent-line">See It.</span>
+            </h1>
+            <p class="hero-subtitle">
+                Bridging the gap between human cognition and digital display. 
+                NeuroLink is pioneering a <strong>Bio-Computer Interface</strong> that translates 
+                your thoughts, ideas, and mental visualizations directly onto a screen — in real time.
+            </p>
+            <div class="hero-actions">
+                <a href="#technology" class="btn btn-primary">
+                    <span>Explore the Tech</span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                </a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-target="128">0</span>
+                    <span class="stat-label">EEG Channels</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="47">0</span><span class="stat-suffix">M</span>
+                    <span class="stat-label">Parameters in DNN</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat">
+                    <span class="stat-number" data-target="93">0</span><span class="stat-suffix">%</span>
+                    <span class="stat-label">Signal Accuracy</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="brain-container">
+                <div class="brain-ring ring-1"></div>
+                <div class="brain-ring ring-2"></div>
+                <div class="brain-ring ring-3"></div>
+                <div class="brain-core">
+                    <span>🧠</span>
+                </div>
+                <div class="signal-pulse pulse-1"></div>
+                <div class="signal-pulse pulse-2"></div>
+                <div class="signal-pulse pulse-3"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// ABOUT THE PROJECT</span>
+                <h2 class="section-title">Decoding the <span class="accent">Mind</span></h2>
+                <p class="section-desc">
+                    NeuroLink is an ambitious research initiative building a next-generation 
+                    Bio-Computer Interface that reads neural signals and renders them as visual output on a display.
+                </p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card" data-aos="fade-up">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>
+                        </svg>
+                    </div>
+                    <h3>Real-Time Thought Rendering</h3>
+                    <p>Our system captures neural activity and decodes it into visual representations with sub-second latency, enabling a fluid mind-to-screen experience.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-delay="100">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2v-4M9 21H5a2 2 0 01-2-2v-4"/>
+                        </svg>
+                    </div>
+                    <h3>Non-Invasive Sensing</h3>
+                    <p>Using advanced high-density EEG arrays and fNIRS sensors, we capture rich neural data without surgical implants — keeping users safe and comfortable.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-delay="200">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                        </svg>
+                    </div>
+                    <h3>Deep Neural Network Core</h3>
+                    <p>At the heart of NeuroLink is a custom deep learning architecture — multi-layered convolutional and transformer networks trained on massive neural datasets.</p>
+                </div>
+                <div class="about-card" data-aos="fade-up" data-delay="300">
+                    <div class="card-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.66 0 3-4.03 3-9s-1.34-9-3-9m0 18c-1.66 0-3-4.03-3-9s1.34-9 3-9"/>
+                        </svg>
+                    </div>
+                    <h3>Open Research</h3>
+                    <p>We believe in transparent science. Our models, datasets, and findings will be published openly to accelerate BCI research worldwide.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="section technology" id="technology">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// CORE TECHNOLOGY</span>
+                <h2 class="section-title">Powered by <span class="accent">Deep Learning</span></h2>
+                <p class="section-desc">
+                    Our pipeline transforms raw neural signals into visual output through a series of 
+                    sophisticated deep learning stages, each optimized for speed and accuracy.
+                </p>
+            </div>
+            <div class="tech-pipeline">
+                <div class="pipeline-stage" data-aos="fade-right">
+                    <div class="stage-number">01</div>
+                    <div class="stage-content">
+                        <h3>Neural Signal Acquisition</h3>
+                        <p>High-density 128-channel EEG captures electrical brain activity at 1024 Hz sampling rate. 
+                           Combined with fNIRS for hemodynamic response data, providing both temporal and spatial resolution.</p>
+                        <div class="tech-tags">
+                            <span class="tag">EEG</span>
+                            <span class="tag">fNIRS</span>
+                            <span class="tag">1024 Hz</span>
+                            <span class="tag">128 Channels</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pipeline-connector"></div>
+                <div class="pipeline-stage" data-aos="fade-right" data-delay="100">
+                    <div class="stage-number">02</div>
+                    <div class="stage-content">
+                        <h3>Preprocessing & Artifact Removal</h3>
+                        <p>Real-time filtering removes noise, eye-blink artifacts, and motion interference. 
+                           Adaptive ICA and wavelet denoising ensure clean signal extraction from raw brain data.</p>
+                        <div class="tech-tags">
+                            <span class="tag">ICA</span>
+                            <span class="tag">Wavelet Transform</span>
+                            <span class="tag">Band-pass Filtering</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pipeline-connector"></div>
+                <div class="pipeline-stage" data-aos="fade-right" data-delay="200">
+                    <div class="stage-number">03</div>
+                    <div class="stage-content">
+                        <h3>Feature Extraction via Deep CNN</h3>
+                        <p>Multi-scale convolutional layers extract spatiotemporal features from preprocessed signals. 
+                           Attention mechanisms focus on task-relevant neural patterns across frequency bands.</p>
+                        <div class="tech-tags">
+                            <span class="tag">CNN</span>
+                            <span class="tag">Attention</span>
+                            <span class="tag">ResNet Blocks</span>
+                            <span class="tag">Multi-scale</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pipeline-connector"></div>
+                <div class="pipeline-stage" data-aos="fade-right" data-delay="300">
+                    <div class="stage-number">04</div>
+                    <div class="stage-content">
+                        <h3>Thought Decoding Transformer</h3>
+                        <p>A custom Vision-Language Transformer maps neural feature embeddings to semantic representations. 
+                           Trained on paired brain-image datasets to learn the mapping from thought to visual concept.</p>
+                        <div class="tech-tags">
+                            <span class="tag">Transformer</span>
+                            <span class="tag">CLIP-aligned</span>
+                            <span class="tag">47M Parameters</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="pipeline-connector"></div>
+                <div class="pipeline-stage" data-aos="fade-right" data-delay="400">
+                    <div class="stage-number">05</div>
+                    <div class="stage-content">
+                        <h3>Visual Reconstruction Engine</h3>
+                        <p>A latent diffusion model conditioned on decoded neural embeddings generates high-fidelity images 
+                           and visualizations that represent the user's mental imagery on screen.</p>
+                        <div class="tech-tags">
+                            <span class="tag">Diffusion Model</span>
+                            <span class="tag">Latent Space</span>
+                            <span class="tag">Real-time Rendering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="section how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// HOW IT WORKS</span>
+                <h2 class="section-title">From <span class="accent">Neuron</span> to <span class="accent">Pixel</span></h2>
+            </div>
+            <div class="workflow">
+                <div class="workflow-step" data-aos="zoom-in">
+                    <div class="step-visual">
+                        <div class="step-icon">🎧</div>
+                        <div class="step-glow"></div>
+                    </div>
+                    <h3>Wear</h3>
+                    <p>Put on the NeuroLink headset — a lightweight, wireless EEG array that conforms to your scalp.</p>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step" data-aos="zoom-in" data-delay="100">
+                    <div class="step-visual">
+                        <div class="step-icon">💭</div>
+                        <div class="step-glow"></div>
+                    </div>
+                    <h3>Think</h3>
+                    <p>Focus on an image, idea, or visualization in your mind. The headset captures your neural activity.</p>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step" data-aos="zoom-in" data-delay="200">
+                    <div class="step-visual">
+                        <div class="step-icon">⚡</div>
+                        <div class="step-glow"></div>
+                    </div>
+                    <h3>Decode</h3>
+                    <p>Our deep neural networks process signals in real-time, extracting visual intent from brain patterns.</p>
+                </div>
+                <div class="workflow-arrow">→</div>
+                <div class="workflow-step" data-aos="zoom-in" data-delay="300">
+                    <div class="step-visual">
+                        <div class="step-icon">🖥️</div>
+                        <div class="step-glow"></div>
+                    </div>
+                    <h3>See</h3>
+                    <p>Watch your thoughts materialize on screen as images, diagrams, or interactive visualizations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neural Network Visualization Section -->
+    <section class="section nn-visual" id="nn-visual">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// NEURAL ARCHITECTURE</span>
+                <h2 class="section-title">Our <span class="accent">Network</span> Architecture</h2>
+                <p class="section-desc">A multi-stage deep learning pipeline processes raw EEG into visual output.</p>
+            </div>
+            <div class="nn-diagram">
+                <canvas id="nnCanvas"></canvas>
+            </div>
+            <div class="arch-details">
+                <div class="arch-card">
+                    <h4>Encoder</h4>
+                    <code>Conv1D → BatchNorm → ReLU → MaxPool</code>
+                    <p>×6 layers with skip connections</p>
+                </div>
+                <div class="arch-card">
+                    <h4>Transformer Core</h4>
+                    <code>MultiHead Attention → FFN → LayerNorm</code>
+                    <p>×8 layers, 12 heads, d_model=512</p>
+                </div>
+                <div class="arch-card">
+                    <h4>Decoder</h4>
+                    <code>Cross-Attention → Deconv → Upsample</code>
+                    <p>Latent diffusion with DDIM sampling</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Research Section -->
+    <section class="section research" id="research">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// RESEARCH & PROGRESS</span>
+                <h2 class="section-title">Where We <span class="accent">Stand</span></h2>
+                <p class="section-desc">
+                    NeuroLink is in active R&D. Here's a snapshot of our current research milestones 
+                    and the challenges ahead.
+                </p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item completed" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Phase 1 — Completed</span>
+                        <h3>Signal Acquisition Pipeline</h3>
+                        <p>Built real-time 128-channel EEG data capture with sub-millisecond latency. Developed custom preprocessing filters achieving 40 dB SNR improvement.</p>
+                    </div>
+                </div>
+                <div class="timeline-item completed" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Phase 2 — Completed</span>
+                        <h3>Neural Feature Extraction</h3>
+                        <p>Trained deep CNN on 50,000+ labeled EEG sessions. Achieved 93% accuracy on mental imagery classification across 40 visual categories.</p>
+                    </div>
+                </div>
+                <div class="timeline-item active" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Phase 3 — In Progress</span>
+                        <h3>Thought-to-Image Generation</h3>
+                        <p>Training a neural-conditioned diffusion model to generate images from decoded brain signals. Currently achieving recognizable shapes and color patterns.</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 62%;">
+                                <span>62%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Phase 4 — Upcoming</span>
+                        <h3>Real-Time Visual Streaming</h3>
+                        <p>Optimize the full pipeline for real-time operation. Target: continuous thought visualization at 15+ fps with high semantic fidelity.</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Phase 5 — Future</span>
+                        <h3>Consumer Prototype</h3>
+                        <p>Miniaturize the hardware into a sleek consumer headset. Build the NeuroLink app for desktop and mobile. Begin closed beta testing.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tech Stack Section -->
+    <section class="section tech-stack">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// TECH STACK</span>
+                <h2 class="section-title">Built <span class="accent">With</span></h2>
+            </div>
+            <div class="stack-grid">
+                <div class="stack-item" data-aos="fade-up">
+                    <div class="stack-icon">🐍</div>
+                    <span>Python</span>
+                </div>
+                <div class="stack-item" data-aos="fade-up" data-delay="50">
+                    <div class="stack-icon">🔥</div>
+                    <span>PyTorch</span>
+                </div>
+                <div class="stack-item" data-aos="fade-up" data-delay="100">
+                    <div class="stack-icon">🧮</div>
+                    <span>TensorFlow</span>
+                </div>
+                <div class="stack-item" data-aos="fade-up" data-delay="150">
+                    <div class="stack-icon">🤖</div>
+                    <span>Transformers</span>
+                </div>
+                <div class="stack-item" data-aos="fade-up" data-delay="200">
+                    <div class="stack-icon">📊</div>
+                    <span>MNE-Python</span>
+                </div>
+                <div class="stack-item" data-aos="fade-up" data-delay="250">
+                    <div class="stack-icon">🖼️</div>
+                    <span>Diffusers</span>
+                </div>
+                <div class="stack-item" data-aos="fade-up" data-delay="300">
+                    <div class="stack-icon">⚡</div>
+                    <span>CUDA / cuDNN</span>
+                </div>
+                <div class="stack-item" data-aos="fade-up" data-delay="350">
+                    <div class="stack-icon">📡</div>
+                    <span>OpenBCI</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact / CTA Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Interested in <span class="accent">NeuroLink</span>?</h2>
+                <p>Whether you're a researcher, developer, neuroscientist, or investor — we'd love to connect. 
+                   Join us in building the future of human-computer interaction.</p>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <select id="interest">
+                            <option value="" disabled selected>I'm interested as a...</option>
+                            <option value="researcher">Researcher / Scientist</option>
+                            <option value="developer">Developer / Engineer</option>
+                            <option value="investor">Investor / Partner</option>
+                            <option value="student">Student</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="4" placeholder="Tell us about your interest in BCI technology..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">
+                        <span>Get In Touch</span>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">⟁</span>
+                    <span class="logo-text">Neuro<span class="accent">Link</span></span>
+                    <p>Pioneering the Bio-Computer Interface.</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-col">
+                        <h4>Project</h4>
+                        <a href="#about">About</a>
+                        <a href="#technology">Technology</a>
+                        <a href="#research">Research</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="https://github.com" target="_blank">GitHub</a>
+                        <a href="#contact">Contact</a>
+                        <a href="#">Twitter / X</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NeuroLink BCI Project. All rights reserved.</p>
+                <p class="footer-tagline">Think It. See It. ⟁</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
